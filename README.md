@@ -4,7 +4,7 @@
 
 **English** · [Русский](README.ru.md)
 
-**[Download Nyx 3.0 RC 4 for Windows and Linux](https://github.com/Kvasir0/nyx/releases/tag/v3.0.0-rc.4)** · [All releases](https://github.com/Kvasir0/nyx/releases)
+**[Download Nyx 3.0 RC 6 for Windows and Linux](https://github.com/Kvasir0/nyx/releases/tag/v3.0.0-rc.6)** · [All releases](https://github.com/Kvasir0/nyx/releases)
 
 ## English
 
@@ -13,7 +13,7 @@ Nyx expands crafting, metallurgy and settlement progression in **Mad Island**. I
 ## Install
 
 1. In Steam, select **`beta_open`** in Mad Island's properties. Nyx targets the current build on that branch.
-2. Download `Nyx_3.0_RC4_Windows-Linux.zip` from the release **Assets**. Extract the entire ZIP to a folder outside the game directory and close the game.
+2. Download `Nyx_3.0_RC6_Windows-Linux.zip` from the release **Assets**. Extract the entire ZIP to a folder outside the game directory and close the game.
 3. **Windows** — run `Nyx_Setup_Windows.exe`. Select the folder containing `Mad Island.exe` or use **Find installed game**.
 4. **Linux / Steam Deck** — open a terminal in the extracted folder and run `bash Nyx_Setup_Linux.sh` (requires Python 3). Use Desktop Mode on Steam Deck. Enable Proton for Mad Island and add `WINEDLLOVERRIDES="winhttp.dll=n,b" %command%` to the Steam launch options. Keep your existing options and a single `%command%` token.
 
@@ -21,15 +21,15 @@ Back up your save before upgrading. Keep the existing module selection when cont
 
 ## Island UI compatibility
 
-[Island UI 0.9.9 by Maliekee](https://github.com/Maliekee/Island-UI/releases/tag/v0.9.9) is optional. When it is present, Nyx uses Island UI for crafting and containers. Standalone Nyx uses its own mod panels and tool slots. Setup can fetch the original Island UI release on request and verify its SHA-256.
+[Island UI 0.9.9 by Maliekee](https://github.com/Maliekee/Island-UI/releases/tag/v0.9.9) is optional. When it is present, placed Nyx workbenches and containers integrate with Island UI. The Storage and Crafting tabs in the Nyx window remain available when their modules are enabled. Standalone Nyx also provides its own tool slots. Setup can fetch the original Island UI release on request and verify its SHA-256.
 
 ## Settings and updates
 
-Install the first compatible build manually. In game, open **F3 → Settings → Nyx updates**. Startup checks are opt-in. When an update package is available for your installed version, select the download button to prepare it for the next launch. Use the full installer when changing modules or dependencies. Testing the whole update from RC 4 requires a newer release.
+Select the **Nyx emblem in the top-right corner of the main menu** before loading a world. Startup checks are opt-in. Once you download and prepare a compatible update, exit the game and start it again. Use the full installer for the first install or if your installation has no update button. Use it when changing modules or dependencies.
 
 ## Known limitations
 
-Tool-tier selection through the Island UI belt and stacking harvested corn are still being checked.
+Tool-tier selection through the Island UI belt is still being checked. RC 6 fixes harvested corn stacking through Nyx's storage interface.
 
 ## Support
 
