@@ -4,7 +4,7 @@
 
 **English** · [Русский](README.ru.md)
 
-**[Download Nyx 3.0 RC 8 for Windows and Linux](https://github.com/Kvasir0/nyx/releases/tag/v3.0.0-rc.8)** · [All releases](https://github.com/Kvasir0/nyx/releases)
+**[Download Nyx 3.0 RC 9 for Windows and Linux](https://github.com/Kvasir0/nyx/releases/tag/v3.0.0-rc.9)** · [All releases](https://github.com/Kvasir0/nyx/releases)
 
 ## English
 
@@ -13,7 +13,7 @@ Nyx expands crafting, metallurgy and settlement progression in **Mad Island**. I
 ## Install
 
 1. In Steam, select **`beta_open`** in Mad Island's properties. Nyx targets the current build on that branch.
-2. Download `Nyx_3.0_RC8_Windows-Linux.zip` from the release **Assets**. Extract the entire ZIP to a folder outside the game directory and close the game.
+2. Download `Nyx_3.0_RC9_Windows-Linux.zip` from the release **Assets**. Extract the entire ZIP to a folder outside the game directory and close the game.
 3. **Windows** — run `Nyx_Setup_Windows.exe`. Select the folder containing `Mad Island.exe` or use **Find installed game**.
 4. **Linux / Steam Deck** — open a terminal in the extracted folder and run `bash Nyx_Setup_Linux.sh` (requires Python 3). Use Desktop Mode on Steam Deck. Enable Proton for Mad Island and add `WINEDLLOVERRIDES="winhttp.dll=n,b" %command%` to the Steam launch options. Keep your existing options and a single `%command%` token.
 
@@ -25,7 +25,7 @@ Back up your save before upgrading. Keep the existing module selection when cont
 
 ## Settings and updates
 
-Select the **Nyx emblem in the top-right corner of the main menu** before loading a world. Startup checks are opt-in. Once you download and prepare a compatible update, exit the game and start it again. Use the full installer for the first install or if your installation has no update button. Use it when changing modules or dependencies.
+Select the **Nyx emblem in the top-right corner of the main menu** before loading a world. Select **Check for updates** to search for a new release. Then select **Prepare update** for a compatible package and restart the game when it is ready. **Manual installation** opens GitHub Releases in the browser. Use the full installer for first-time setup or to change installed modules.
 
 ## Known limitations
 
