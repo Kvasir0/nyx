@@ -4,14 +4,14 @@
 
 **Русский** · [English](README.md)
 
-**[Скачать Nyx 3.0 RC 6 для Windows и Linux](https://github.com/Kvasir0/nyx/releases/tag/v3.0.0-rc.6)** · [Все релизы](https://github.com/Kvasir0/nyx/releases)
+**[Скачать Nyx 3.0 RC 8 для Windows и Linux](https://github.com/Kvasir0/nyx/releases/tag/v3.0.0-rc.8)** · [Все релизы](https://github.com/Kvasir0/nyx/releases)
 
 Nyx расширяет крафт, металлургию и развитие поселения в **Mad Island**, добавляет дома и интерьер, Атлас предметов, Каталог и инструменты управления работниками. Установить можно весь комплект или отдельные компоненты. Мастер подбирает обязательные зависимости. Интерфейс Nyx доступен на русском, английском, китайском и японском.
 
 ## Установка
 
 1. В Steam выбери ветку **`beta_open`** в свойствах Mad Island. Nyx рассчитан на актуальную сборку этой ветки.
-2. Скачай `Nyx_3.0_RC6_Windows-Linux.zip` в разделе **Assets** релиза. Распакуй весь ZIP в отдельную папку вне папки игры и закрой игру.
+2. Скачай `Nyx_3.0_RC8_Windows-Linux.zip` в разделе **Assets** релиза. Распакуй весь ZIP в отдельную папку вне папки игры и закрой игру.
 3. **Windows** — запусти `Nyx_Setup_Windows.exe`. Укажи папку с `Mad Island.exe` вручную или нажми «Найти установленную игру».
 4. **Linux / Steam Deck** — в терминале из распакованной папки выполни `bash Nyx_Setup_Linux.sh` (нужен Python 3). На Steam Deck используй режим рабочего стола. Для Mad Island включи Proton и добавь к параметрам запуска Steam `WINEDLLOVERRIDES="winhttp.dll=n,b" %command%`. Сохрани имеющиеся параметры и оставь одно вхождение `%command%`.
 
