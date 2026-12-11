@@ -6,10 +6,13 @@
 
 **[Download Nyx 3.1 RC 1 for Windows and Linux](https://github.com/Kvasir0/nyx/releases/tag/v3.1.0-rc.1)** · [All releases](https://github.com/Kvasir0/nyx/releases)
 
-> **New independent module:** [Nyx Russian Localization 0.2.7 RC](modules/russian-localization/README.en.md) — standalone Russian translation for Mad Island 0.6.0.16 beta. No Nyx Core or legacy expansion required. [Download](modules/russian-localization/README.md).
->
-> The Nyx 3.x expansion below is separate.
+## Standalone Russian Localization — 0.2.7 RC
 
+Russian translation of menus, items, creatures and story dialogue for Mad Island 0.6.0.16 beta. Requires BepInEx 5 (tested development environment: 5.4.23.5, Windows x64); no Nyx Core or other Nyx modules required. Story export coverage: 99.98%; full in-game acceptance remains pending.
+
+**[Download ZIP](modules/russian-localization/downloads/0.2.7-rc/Nyx_Russian_Localization_0.2.7_RC.zip?raw=true)** · [DLL](modules/russian-localization/downloads/0.2.7-rc/NyxRussianBootstrap.dll?raw=true) · [Source](modules/russian-localization/downloads/0.2.7-rc/Nyx_Russian_Localization_0.2.7_RC_source.zip?raw=true) · [Checksums](modules/russian-localization/downloads/0.2.7-rc/SHA256.txt)
+
+With BepInEx installed, extract the ZIP into the game directory, then select Русский in the game settings. To update, replace the previous plugin DLL; to uninstall, remove `BepInEx/plugins/NyxRussianBootstrap.dll`. The legacy expansion described below is separate.
 
 ## English
 
