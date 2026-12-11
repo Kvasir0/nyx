@@ -12,7 +12,7 @@ Nyx расширяет крафт, металлургию и развитие п
 
 Nyx Russian Localization переводит интерфейс, предметы, существ и сюжет Mad Island 0.6.0.16 beta с японского. Требуется BepInEx 5 (среда разработки: 5.4.23.5, Windows x64). Ядро Nyx и другие модули не нужны. Покрытие сюжетной выгрузки — 99,98%; полная игровая приёмка ещё предстоит.
 
-**[Скачать ZIP](modules/russian-localization/downloads/0.2.7-rc/Nyx_Russian_Localization_0.2.7_RC.zip?raw=true)** · [DLL](modules/russian-localization/downloads/0.2.7-rc/NyxRussianBootstrap.dll?raw=true) · [Исходники](modules/russian-localization/downloads/0.2.7-rc/Nyx_Russian_Localization_0.2.7_RC_source.zip?raw=true) · [Контрольные суммы](modules/russian-localization/downloads/0.2.7-rc/SHA256.txt)
+**[Скачать ZIP](modules/russian-localization/downloads/0.2.7-rc/Nyx_Russian_Localization_0.2.7_RC.zip?raw=true)** · [DLL](modules/russian-localization/downloads/0.2.7-rc/NyxRussianBootstrap.dll?raw=true) · [Контрольные суммы](modules/russian-localization/downloads/0.2.7-rc/SHA256.txt)
 
 При установленном BepInEx распакуйте ZIP в корневую папку игры и выберите русский язык в настройках. Для обновления замените прежний DLL, для удаления — удалите `BepInEx/plugins/NyxRussianBootstrap.dll`. Описанный далее Nyx 3.x — отдельный комплект.
 

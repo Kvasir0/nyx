@@ -10,7 +10,7 @@
 
 Russian translation of menus, items, creatures and story dialogue for Mad Island 0.6.0.16 beta. Requires BepInEx 5 (tested development environment: 5.4.23.5, Windows x64); no Nyx Core or other Nyx modules required. Story export coverage: 99.98%; full in-game acceptance remains pending.
 
-**[Download ZIP](modules/russian-localization/downloads/0.2.7-rc/Nyx_Russian_Localization_0.2.7_RC.zip?raw=true)** · [DLL](modules/russian-localization/downloads/0.2.7-rc/NyxRussianBootstrap.dll?raw=true) · [Source](modules/russian-localization/downloads/0.2.7-rc/Nyx_Russian_Localization_0.2.7_RC_source.zip?raw=true) · [Checksums](modules/russian-localization/downloads/0.2.7-rc/SHA256.txt)
+**[Download ZIP](modules/russian-localization/downloads/0.2.7-rc/Nyx_Russian_Localization_0.2.7_RC.zip?raw=true)** · [DLL](modules/russian-localization/downloads/0.2.7-rc/NyxRussianBootstrap.dll?raw=true) · [Checksums](modules/russian-localization/downloads/0.2.7-rc/SHA256.txt)
 
 With BepInEx installed, extract the ZIP into the game directory, then select Русский in the game settings. To update, replace the previous plugin DLL; to uninstall, remove `BepInEx/plugins/NyxRussianBootstrap.dll`. The legacy expansion described below is separate.
 
