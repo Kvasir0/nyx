@@ -6,6 +6,11 @@
 
 **[Download Nyx 3.1 RC 1 for Windows and Linux](https://github.com/Kvasir0/nyx/releases/tag/v3.1.0-rc.1)** · [All releases](https://github.com/Kvasir0/nyx/releases)
 
+> **New independent module:** [Nyx Russian Localization 0.2.7 RC](modules/russian-localization/README.en.md) — standalone Russian translation for Mad Island 0.6.0.16 beta. No Nyx Core or legacy expansion required. [Download](modules/russian-localization/README.md).
+>
+> The Nyx 3.x expansion below is separate.
+
+
 ## English
 
 Nyx expands crafting, metallurgy and settlement progression in **Mad Island**. It adds houses, interiors, the Item Atlas, a Catalogue and worker management. Install the full package or choose individual modules. Setup resolves their required dependencies. Nyx supports Russian, English, Chinese and Japanese.
