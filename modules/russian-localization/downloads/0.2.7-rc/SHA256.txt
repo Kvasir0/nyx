@@ -1,2 +1,0 @@
-bf52ef472318f6eda1fefd34b25691a81fb07e253e6e45589ee3bdb7b4f35444  NyxRussianBootstrap.dll
-cf0a2de03920cbb3d6d6eb7b2862778cac06fd4f8580482f4b2862f101869c5e  Nyx_Russian_Localization_0.2.7_RC.zip
